@@ -1,0 +1,10 @@
+{
+  "name": "depsentry",
+  "version": "0.1.0",
+  "description": "Walks the full dependency tree (npm, PyPI) and flags packages you have no reason to trust",
+  "type": "module",
+  "bin": { "depsentry": "src/cli.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
